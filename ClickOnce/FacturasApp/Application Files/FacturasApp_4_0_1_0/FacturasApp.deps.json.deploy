@@ -6,7 +6,7 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v10.0": {
-      "FacturasApp/4.0.0": {
+      "FacturasApp/4.0.1": {
         "dependencies": {
           "FacturasApp.Core": "1.0.0",
           "FacturasApp.Extraction.Windows": "1.0.0",
@@ -176,7 +176,7 @@
     }
   },
   "libraries": {
-    "FacturasApp/4.0.0": {
+    "FacturasApp/4.0.1": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

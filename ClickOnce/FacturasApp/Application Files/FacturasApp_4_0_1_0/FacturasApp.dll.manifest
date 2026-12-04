@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
-  <asmv1:assemblyIdentity name="FacturasApp.exe" version="4.0.0.2" publicKeyToken="0000000000000000" language="es" processorArchitecture="msil" type="win32" />
+  <asmv1:assemblyIdentity name="FacturasApp.exe" version="4.0.1.0" publicKeyToken="0000000000000000" language="es" processorArchitecture="msil" type="win32" />
   <description asmv2:iconFile="Assets/app-icon.ico" xmlns="urn:schemas-microsoft-com:asm.v1">Aplicación para procesar y gestionar facturas</description>
   <application />
   <entryPoint>
@@ -108,13 +108,13 @@
       <dsig:DigestValue>18Rbjk4QJ4MeL8jN+UH69R0opm/qz8qqc32nMmLntQc=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="FacturasApp.Core.dll" size="305664">
+  <file name="FacturasApp.Core.dll" size="329728">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>1yJcL30qSW/cGyXCBUy+fhQIVRY7NXNOCgA0lsqExE0=</dsig:DigestValue>
+      <dsig:DigestValue>M+THtkbK4il6nZLEh7DauWnzI33xKEAEWYsALJzsglo=</dsig:DigestValue>
     </hash>
   </file>
   <file name="FacturasApp.Extraction.Windows.dll" size="25088">
@@ -123,16 +123,16 @@
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>yddvHGG0kaP24DeqC1PmFRddMS5a9WSXEJ8vgI26KsY=</dsig:DigestValue>
+      <dsig:DigestValue>THlKEnSGSqqsLeN1oF97KTmmm+HRJ0IjlmsdlGbloIg=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="FacturasApp.Infrastructure.dll" size="42496">
+  <file name="FacturasApp.Infrastructure.dll" size="53248">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>jEXt13nS/p4q1E+Uurv/1YExi56AEpL6zmO0DVQuwqo=</dsig:DigestValue>
+      <dsig:DigestValue>trbcKs3KVj945/dBjNBULo0Ym+IiOS9+ELkCVhjwpS8=</dsig:DigestValue>
     </hash>
   </file>
   <file name="FacturasApp.deps.json" size="9140">
@@ -141,16 +141,16 @@
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>0Gt/dSc1Bzv67ZagErQ1YsHKyG9zj6QuyheLEPYxAEg=</dsig:DigestValue>
+      <dsig:DigestValue>TOblVxRkrga29iWRh9RyGRfd8rd0UvODS5RwjLquDkA=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="FacturasApp.dll" size="871936">
+  <file name="FacturasApp.dll" size="874496">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>/TGR/i9+Ryc2wZFUUwuIceMMRQCKcWQHXUMoKQY0Uho=</dsig:DigestValue>
+      <dsig:DigestValue>bnPSBqFntAc3mtD1AmDQnqRPXSRt872Vri0Zbi1EhTY=</dsig:DigestValue>
     </hash>
   </file>
   <file name="FacturasApp.exe" size="383488">
@@ -159,7 +159,7 @@
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>waHkHRrseJ9t8+WLzL4onO26SnOecgpDqSbJZ8KkHns=</dsig:DigestValue>
+      <dsig:DigestValue>kAI1SaqSf3NgCAbXEFDib+GrBHVxHdWww/Dwoze9ntw=</dsig:DigestValue>
     </hash>
   </file>
   <file name="FacturasApp.runtimeconfig.json" size="519">
